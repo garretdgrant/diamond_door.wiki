@@ -12,7 +12,7 @@
 | `password_digest` | string        | not null                  |
 |                   |               |                           |
 
-index on `email, unique: true`
-index on session_token, unique: true
-has_many jobs
-has_many reviews
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* `has_many jobs`
+* `has_many reviews`
