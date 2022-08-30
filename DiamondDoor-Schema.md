@@ -40,6 +40,7 @@
 | `salary`        | integer       |                       |
 | `company_id`    | bigint        | not null, foreign key |
 
+* `belongs_to` companies
 
 ## `reviews`
 
