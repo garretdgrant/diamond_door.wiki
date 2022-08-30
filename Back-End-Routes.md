@@ -9,7 +9,7 @@
 * `DELETE /api/session` - logout
 ### companies
 * `GET /api/companies` - company index
-* `GET /api/companies/:company_id` - company show page - contains review form and index
+* `GET /api/companies/:id` - company show page - contains review form and index
 ### jobs
 * `GET /api/jobs` - jobs - index
 * `GET /api/jobs/:job_id` job show page
