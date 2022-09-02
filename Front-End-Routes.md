@@ -18,9 +18,9 @@
         * `ReviewIndex`
         * `JobsIndex` - save/unsave (specific company jobs)
 * `/jobs`
-        * `Jobs Index` - save/unsave (Jobs from all companies) 
-* `jobs/:job_id
-        * 'Job Show Page` - save/unsave
+    * `Jobs Index` - save/unsave (Jobs from all companies) 
+* `jobs/:job_id`
+    * `Job Show Page` - save/unsave
 
 
 
