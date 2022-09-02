@@ -12,8 +12,15 @@
     * `Company Reviews` - update/destroy
 * `/companies`
     * `CompanyIndex` 
-* `/companies/:id`
+* `/companies/:company_id`
     * `CompanyShow`
         * `ReviewForm` - create
         * `ReviewIndex`
-        * `JobsIndex` - create/destroy save
+        * `JobsIndex` - save/unsave (specific company jobs)
+* `/jobs`
+        * `Jobs Index` - save/unsave (Jobs from all companies) 
+* `jobs/:job_id
+        * 'Job Show Page` - save/unsave
+
+
+
