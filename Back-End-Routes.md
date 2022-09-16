@@ -10,11 +10,10 @@
 ### companies
 * `GET /api/companies` - company index
 * `GET /api/companies/:id` - company show page - contains review form and index
-### jobs
-* `GET /api/jobs` - jobs - index
-* `GET /api/jobs/:job_id` job show page
-* `POST /api/jobs` - save a job
-* `DELETE /api/jobs` - delete a saved job
+### Interviews
+* `GET /api/interviews/:company_id` - Interviews - index
+* `POST /api/interviews/:company_id` - save a job
+* `DELETE /api/interview/:interview_id` - delete a saved job
 ### reviews
 * `GET /api/reviews/:company_id` - review index for a company
 * `POST /api/reviews` - add a review 
